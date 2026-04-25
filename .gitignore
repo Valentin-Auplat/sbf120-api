@@ -1,0 +1,6 @@
+.env
+/venv
+data/sbf120.db
+data/temp/
+__pycache__/
+*.pyc
