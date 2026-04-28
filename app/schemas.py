@@ -20,3 +20,11 @@ class DocumentCreate(DocumentBase):#DocumentBase + what we would let the user cr
     #mot_de_passe: str
     pass
 
+class ChunkResult(BaseModel): #Pour donner une forme adéquate aux réponses de search qui renvoie des chunks et d'autres infos
+    model_config = ConfigDict(from_attributes=True) #Tells Pydantic that ii will not read dict, but objects with attributes
+
+    texte: str
+    ticker: str
+    annee: int
+    numero_de_page: int
+    score_similarite: float
