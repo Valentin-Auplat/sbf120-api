@@ -28,3 +28,4 @@ class ChunkResult(BaseModel): #Pour donner une forme adéquate aux réponses de 
     annee: int
     numero_de_page: int
     score_similarite: float
+    chunk_type: str

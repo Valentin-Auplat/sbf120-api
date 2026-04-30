@@ -39,6 +39,7 @@ class Chunk(Base):
     chunk_index = Column(Integer, nullable=False)
     texte = Column(Text, nullable=False)
     tokens_count = Column(Integer, nullable=True)
+    chunk_type = Column(String, nullable=True)
 
     document = relationship("Documents", back_populates="chunks") #Juste du python (pas du SQL) : permet de trouver rapidement le ticker d'un chunk en faisant cette liaison au lieu de devoir faire une requête complète pour trouver des infos sur le document d'où le chunk provient.
 
